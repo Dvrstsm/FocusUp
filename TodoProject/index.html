@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>FocusUp 3.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+<canvas id="bgCanvas"></canvas>
+
+<div class="sidebar">
+    <h2>Дни недели</h2>
+    <ul id="weekDays">
+        <li data-day="monday" class="active">Понедельник</li>
+        <li data-day="tuesday">Вторник</li>
+        <li data-day="wednesday">Среда</li>
+        <li data-day="thursday">Четверг</li>
+        <li data-day="friday">Пятница</li>
+        <li data-day="saturday">Суббота</li>
+        <li data-day="sunday">Воскресенье</li>
+    </ul>
+</div>
+
+<div class="container">
+    <div class="header">
+        <h1>FocusUp 3.0</h1>
+        <button id="themeToggle">🌙</button>
+    </div>
+
+    <div class="inputBlock">
+        <input type="text" id="taskInput" placeholder="Добавить задачу...">
+        <button id="addTask">+</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="progressBlock">
+        <div class="progressBar">
+            <div id="progressFill"></div>
+        </div>
+        <p id="progressText">0% выполнено</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
